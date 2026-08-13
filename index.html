@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prado e Vasconcelos | Advocacia e Consultoria Jurídica</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            800: '#0f172a',
+                            900: '#0b1120',
+                            950: '#050811',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#d97706',
+                            600: '#b45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Inter + Playfair Display) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#inicio" class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-gold-400 to-gold-600 rounded flex items-center justify-center text-navy-900 font-bold text-xl shadow-lg">
+                        PV
+                    </div>
+                    <div>
+                        <span class="text-xl font-serif font-bold text-white tracking-wide block">PRADO E VASCONCELOS</span>
+                        <span class="text-xs text-gold-400 tracking-widest uppercase block -mt-1">Advocacia & Consultoria</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+                    <a href="#inicio" class="hover:text-gold-400 transition-colors">Início</a>
+                    <a href="#atuacao" class="hover:text-gold-400 transition-colors">Áreas de Atuação</a>
+                    <a href="#sobre" class="hover:text-gold-400 transition-colors">O Escritório</a>
+                    <a href="#diferenciais" class="hover:text-gold-400 transition-colors">Diferenciais</a>
+                    <a href="#contato" class="hover:text-gold-400 transition-colors">Contato</a>
+                </nav>
+
+                <!-- CTA Header -->
+                <div class="hidden md:flex items-center">
+                    <a href="https://wa.me/5565999999999?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20um%20de%20nossos%20especialistas." 
+                       target="_blank"
+                       class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg text-xs font-semibold uppercase tracking-wider bg-gold-500 text-navy-950 hover:bg-gold-400 transition-all transform hover:-translate-y-0.5 shadow-md">
+                       <i class="fa-brands font-bold fa-whatsapp text-sm mr-2"></i> Agendar Consulta
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-b border-slate-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="#inicio" class="block text-slate-300 hover:text-gold-400 py-2">Início</a>
+            <a href="#atuacao" class="block text-slate-300 hover:text-gold-400 py-2">Áreas de Atuação</a>
+            <a href="#sobre" class="block text-slate-300 hover:text-gold-400 py-2">O Escritório</a>
+            <a href="#diferenciais" class="block text-slate-300 hover:text-gold-400 py-2">Diferenciais</a>
+            <a href="#contato" class="block text-slate-300 hover:text-gold-400 py-2">Contato</a>
+            <a href="https://wa.me/5565999999999?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20um%20de%20nossos%20especialistas." 
+               target="_blank"
+               class="block text-center w-full mt-4 px-5 py-3 rounded-lg text-xs font-semibold uppercase tracking-wider bg-gold-500 text-navy-950">
+               <i class="fa-brands fa-whatsapp text-sm mr-2"></i> Falar com um dos nossos especialistas
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="relative pt-32 pb-20 md:pt-44 md:pb-32 bg-gradient-to-b from-navy-950 via-navy-900 to-slate-900 text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#d97706_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <span class="inline-block py-1 px-3 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-400 text-xs font-medium tracking-widest uppercase mb-6">
+                    Soluções Jurídicas Ágeis & Descomplicadas
+                </span>
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight text-white mb-6">
+                    Defesa estratégica e soluções ágeis para resguardar seus direitos.
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-300 mb-8 font-light leading-relaxed">
+                    Atendimento jurídico personalizado, transparente e sem complicação. Atuação em todo o Brasil de forma 100% digital e ágil.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/5565999999999?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20um%20de%20nossos%20especialistas." 
+                       target="_blank"
+                       class="inline-flex items-center justify-center px-8 py-4 rounded-lg bg-gold-500 text-navy-950 font-bold hover:bg-gold-400 transition-all shadow-lg hover:shadow-gold-500/20 text-base">
+                       <i class="fa-brands fa-whatsapp text-xl mr-3"></i> Falar com um de nossos especialistas
+                    </a>
+                    <a href="#atuacao" 
+                       class="inline-flex items-center justify-center px-8 py-4 rounded-lg border border-slate-700 hover:border-slate-500 bg-slate-800/50 text-slate-200 font-medium transition-all text-base">
+                       Conhecer Áreas de Atuação
+                    </a>
+                </div>
+
+                <!-- Stats / Highlights -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 mt-16 pt-8 border-t border-slate-800/80">
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-bold text-gold-400 font-serif">Nacional</div>
+                        <div class="text-xs sm:text-sm text-slate-400 mt-1">Atuação em todo o Brasil</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-bold text-gold-400 font-serif">Agilidade</div>
+                        <div class="text-xs sm:text-sm text-slate-400 mt-1">Transparência em cada etapa</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-bold text-gold-400 font-serif">Segurança</div>
+                        <div class="text-xs sm:text-sm text-slate-400 mt-1">Compromisso com o cliente</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÁREAS DE ATUAÇÃO -->
+    <section id="atuacao" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold text-gold-600 tracking-widest uppercase mb-2">Especialidades</h2>
+                <p class="text-3xl sm:text-4xl font-bold text-slate-900">Como Podemos Ajudar Você e Sua Empresa</p>
+                <div class="w-16 h-1 bg-gold-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Card 1: Criminal com destaque ao Tribunal do Júri -->
+                <div class="bg-slate-50 rounded-xl p-8 border border-slate-100 hover:border-gold-500/30 hover:shadow-xl transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-navy-900 text-gold-400 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                            <i class="fa-solid fa-gavel"></i>
+                        </div>
+                        <div class="inline-block px-2.5 py-0.5 rounded text-xs font-semibold bg-gold-500/10 text-gold-600 mb-2">Atuação Especializada</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Direito Criminal & Tribunal do Júri</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            <strong>Destaque e sólida atuação no Tribunal do Júri</strong> com sustentação oral defensiva, além de acompanhamento em delegacias, prisão em flagrante, inquéritos e defesas técnicas integrais.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5565999999999?text=Ol%C3%A1!%20Preciso%20de%20atendimento%20especializado%20em%20Direito%20Criminal." target="_blank" class="text-gold-600 group-hover:text-gold-700 text-sm font-semibold inline-flex items-center">
+                        Falar com Especialista <i class="fa-solid fa-arrow-right ml-2 text-xs transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+
+                <!-- Card 2: Trabalhista (Empregados e Empresas) -->
+                <div class="bg-slate-50 rounded-xl p-8 border border-slate-100 hover:border-gold-500/30 hover:shadow-xl transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-navy-900 text-gold-400 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Direito Trabalhista (Empregados e Empresas)</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Defesa integral dos direitos dos trabalhadores (verbas rescisórias, horas extras, rescisão indireta) e <strong>consultoria/defesa preventiva para empresas</strong> visando mitigação de passivos trabalhistas.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5565999999999?text=Ol%C3%A1!%20Preciso%20de%20ajuda%20com%20Direito%20Trabalhista." target="_blank" class="text-gold-600 group-hover:text-gold-700 text-sm font-semibold inline-flex items-center">
+                        Falar com Especialista <i class="fa-solid fa-arrow-right ml-2 text-xs transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+
+                <!-- Card 3: Cível e Saúde -->
+                <div class="bg-slate-50 rounded-xl p-8 border border-slate-100 hover:border-gold-500/30 hover:shadow-xl transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-navy-900 text-gold-400 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                            <i class="fa-solid fa-file-contract"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Direito Cível, Família & Saúde</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Inventários, partilha de bens, obrigações de fazer e <strong>liminares de urgência na área da saúde</strong> (fornecimento de medicamentos, tratamentos, cirurgias e planos de saúde).
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5565999999999?text=Ol%C3%A1!%20Preciso%20de%20atendimento%20em%20Direito%20C%C3%ADvel%20e%20Sa%C3%BAde." target="_blank" class="text-gold-600 group-hover:text-gold-700 text-sm font-semibold inline-flex items-center">
+                        Falar com Especialista <i class="fa-solid fa-arrow-right ml-2 text-xs transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+
+                <!-- Card 4: Previdenciário -->
+                <div class="bg-slate-50 rounded-xl p-8 border border-slate-100 hover:border-gold-500/30 hover:shadow-xl transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-navy-900 text-gold-400 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                            <i class="fa-solid fa-hands-holding-child"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Direito Previdenciário</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Planejamento de aposentadoria, concessão e revisão de benefícios, BPC/LOAS, Auxílio-Maternidade, auxílio-doença e recursos administrativos/judiciais contra o INSS.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5565999999999?text=Ol%C3%A1!%20Preciso%20de%20ajuda%20com%20Direito%20Previdenci%C3%A1rio." target="_blank" class="text-gold-600 group-hover:text-gold-700 text-sm font-semibold inline-flex items-center">
+                        Falar com Especialista <i class="fa-solid fa-arrow-right ml-2 text-xs transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+
+                <!-- Card 5: Consumidor -->
+                <div class="bg-slate-50 rounded-xl p-8 border border-slate-100 hover:border-gold-500/30 hover:shadow-xl transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-navy-900 text-gold-400 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Direito do Consumidor</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Defesa contra cobranças indevidas, golpes financeiros, negativação indevida nos órgãos de proteção ao crédito e indenizações por danos morais e materiais.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5565999999999?text=Ol%C3%A1!%20Preciso%20de%20ajuda%20com%20Direito%20do%20Consumidor." target="_blank" class="text-gold-600 group-hover:text-gold-700 text-sm font-semibold inline-flex items-center">
+                        Falar com Especialista <i class="fa-solid fa-arrow-right ml-2 text-xs transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+
+                <!-- Card 6: Consultoria Preventiva & Estratégica -->
+                <div class="bg-slate-50 rounded-xl p-8 border border-slate-100 hover:border-gold-500/30 hover:shadow-xl transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-navy-900 text-gold-400 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Consultoria & Pareceres</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Análise prévia de riscos, pareceres fundamentados e soluções preventivas para evitar litígios demorados e garantir total segurança jurídica.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5565999999999?text=Ol%C3%A1!%20Gostaria%20de%20uma%20consultoria%20jur%C3%ADdica." target="_blank" class="text-gold-600 group-hover:text-gold-700 text-sm font-semibold inline-flex items-center">
+                        Falar com Especialista <i class="fa-solid fa-arrow-right ml-2 text-xs transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE O ESCRITÓRIO -->
+    <section id="sobre" class="py-20 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Coluna Texto -->
+                <div>
+                    <h2 class="text-xs font-bold text-gold-600 tracking-widest uppercase mb-2">Sobre Nós</h2>
+                    <h3 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-6">
+                        Compromisso técnico com uma comunicação clara e transparente em todo o país.
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed mb-4">
+                        O escritório <strong>Prado e Vasconcelos</strong> nasceu da convicção de que a advocacia de excelência precisa ser acessível, ágil e livre de complicações desnecessárias.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed mb-6">
+                        Priorizamos uma atuação transparente e desmistificada: explicamos cada etapa do processo em linguagem simples e direta, mantendo você sempre informado e seguro sobre seus direitos.
+                    </p>
+
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-slate-700 text-sm font-medium">
+                            <i class="fa-solid fa-circle-check text-gold-500 mr-3 text-base"></i> Atendimento 100% digital e rápido para todo o Brasil
+                        </li>
+                        <li class="flex items-center text-slate-700 text-sm font-medium">
+                            <i class="fa-solid fa-circle-check text-gold-500 mr-3 text-base"></i> Linguagem objetiva, sem juridiquês
+                        </li>
+                        <li class="flex items-center text-slate-700 text-sm font-medium">
+                            <i class="fa-solid fa-circle-check text-gold-500 mr-3 text-base"></i> Acompanhamento em tempo real e próximo de cada cliente
+                        </li>
+                    </ul>
+
+                    <a href="https://wa.me/5565999999999?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20um%20de%20nossos%20especialistas." 
+                       target="_blank"
+                       class="inline-flex items-center px-6 py-3 rounded-lg bg-navy-900 text-white font-semibold text-sm hover:bg-navy-800 transition-colors shadow">
+                        Falar com um de nossos especialistas
+                    </a>
+                </div>
+
+                <!-- Coluna Destaque Card -->
+                <div class="bg-navy-900 text-white p-8 sm:p-10 rounded-2xl shadow-xl relative overflow-hidden">
+                    <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-gold-500/10 rounded-full blur-2xl"></div>
+                    <i class="fa-solid fa-quote-left text-gold-500/30 text-5xl mb-6 block"></i>
+                    <p class="text-lg italic text-slate-200 mb-6 leading-relaxed">
+                        "O papel da advocacia moderna não é apenas peticionar, mas acolher, orientar com verdade e buscar a solução mais rápida e justa para quem nos confia sua causa."
+                    </p>
+                    <div class="border-t border-slate-800 pt-6">
+                        <p class="font-bold text-white text-base">Prado e Vasconcelos</p>
+                        <p class="text-xs text-gold-400 uppercase tracking-wider mt-1">Advocacia & Consultoria Jurídica</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section id="diferenciais" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold text-gold-600 tracking-widest uppercase mb-2">Por que nos escolher</h2>
+                <p class="text-3xl sm:text-4xl font-bold text-slate-900">Nossos Pilares de Atuação</p>
+                <div class="w-16 h-1 bg-gold-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-gold-500/10 text-gold-600 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Comunicação Direta</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Explicamos seus direitos sem termos complexos. Você sempre entenderá o andamento da sua causa.
+                    </p>
+                </div>
+
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-gold-500/10 text-gold-600 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Presença Nacional</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Atendimento 100% digital e integrado para atender demandas em qualquer tribunal do país com máxima rapidez.
+                    </p>
+                </div>
+
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-gold-500/10 text-gold-600 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Atuação Estratégica</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Análise aprofundada de cada detalhe para construir a tese jurídica mais sólida possível para o seu caso.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTATO -->
+    <footer id="contato" class="bg-navy-950 text-slate-400 pt-16 pb-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-slate-900">
+                
+                <!-- Coluna 1 -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-8 h-8 bg-gradient-to-br from-gold-400 to-gold-600 rounded flex items-center justify-center text-navy-900 font-bold text-sm">
+                            PV
+                        </div>
+                        <span class="text-lg font-serif font-bold text-white tracking-wide">PRADO E VASCONCELOS</span>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-sm mb-6">
+                        Advocacia pautada na ética, eficiência e no respeito ao cliente. Atendimento digital em todo o Brasil.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Coluna 2: Navegação -->
+                <div>
+                    <h4 class="text-white text-sm font-semibold mb-4 uppercase tracking-wider">Links Rápidos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#inicio" class="hover:text-gold-400 transition-colors">Início</a></li>
+                        <li><a href="#atuacao" class="hover:text-gold-400 transition-colors">Áreas de Atuação</a></li>
+                        <li><a href="#sobre" class="hover:text-gold-400 transition-colors">O Escritório</a></li>
+                        <li><a href="#diferenciais" class="hover:text-gold-400 transition-colors">Diferenciais</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Contato -->
+                <div>
+                    <h4 class="text-white text-sm font-semibold mb-4 uppercase tracking-wider">Atendimento</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-globe text-gold-500 mt-1 mr-3"></i>
+                            <span>Atendimento Digital em todo o Brasil</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-envelope text-gold-500 mr-3"></i>
+                            <span>contato@pradoevasconcelos.adv.br</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-phone text-gold-500 mr-3"></i>
+                            <span>(65) 99999-9999</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="pt-8 text-center text-xs text-slate-500 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>&copy; 2026 Prado e Vasconcelos Advocacia. Todos os direitos reservados.</p>
+                <p>OAB/MT nº 35.627/O</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+    <a href="https://wa.me/5565999999999?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20um%20de%20nossos%20especialistas." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 z-50 bg-emerald-500 text-white p-4 rounded-full shadow-2xl hover:bg-emerald-600 transition-all transform hover:scale-110 flex items-center justify-center group"
+       aria-label="Falar com um de nossos especialistas pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <!-- Tooltip no Hover -->
+        <span class="absolute right-16 bg-slate-900 text-white text-xs px-3 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-md pointer-events-none">
+            Falar com um de nossos especialistas
+        </span>
+    </a>
+
+    <!-- SCRIPT MENU MOBILE -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Fechar menu ao clicar em um link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
